@@ -3,7 +3,7 @@
 <h2>Серверная авторизация OAuth 2.0 (Authorization Code Grant Flow):<h2>
 <p>Процесс серверной авторизации сайта состоит из 4-х шагов:</p>
 <ul>
-<li>Открытие диалога авторизации OAuth <code>&lt;service&gt;/oauth/authorize?response_type=code&client_id=&lt; APP_ID &gt;&redirect_uri=&lt; REDIRECT_URI&gt;</code><br>( параметр <code>redirect_uri</code> необходимо передавать только если он не указан в настройках приложения );</li>
+<li>Открытие диалога авторизации OAuth 2.0 <code>&lt;service&gt;/oauth/authorize?response_type=code&client_id=&lt; APP_ID &gt;&redirect_uri=&lt; REDIRECT_URI&gt;</code><br>( параметр <code>redirect_uri</code> необходимо передавать только если он не указан в настройках приложения );</li>
 <li>Разрешение прав доступа;</li>
 <li>Получение <strong>code</strong><br>
 После успешной авторизации приложения браузер пользователя будет перенаправлен по адресу <strong>REDIRECT_URI.</strong><br>
